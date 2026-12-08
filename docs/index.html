@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width">
+<title>Chicago Permit Delay Triage | Machine Learning</title>
+<style>
+:root{font:16px/1.45 system-ui;color:#e7eefc;background:#0e172a}*{box-sizing:border-box}body{max-width:1100px;margin:0 auto;padding:clamp(16px,4vw,54px)}header{margin-bottom:24px}h1{font-size:clamp(28px,5.2vw,55px);line-height:1.03;margin:10px 0}.kicker{color:#60e0c7;font-weight:700;letter-spacing:.15em;font-size:.8rem}.muted{color:#adbad3}.controls,.panel,.tile{background:#17243d;border:1px solid #34496a;border-radius:14px;padding:16px}.controls{display:flex;gap:16px;flex-wrap:wrap}.controls label{display:grid;gap:6px;font-weight:650}select{color:#e7eefc;background:#0e172a;border:1px solid #6a80a2;border-radius:8px;padding:9px}button{color:#051824;background:#66dac5;border:0;border-radius:8px;padding:10px;align-self:end;cursor:pointer}.grid{margin:16px 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}.tile strong{font-size:1.65rem;display:block}.panel svg{width:100%;height:auto}.legend{display:flex;flex-wrap:wrap;gap:12px;font-size:.9rem}.legend span:before{display:inline-block;content:"";width:10px;height:10px;border-radius:50%;background:var(--c);margin-right:6px}a{color:#a8c6fd}footer{font-size:.92rem;margin-top:16px}
+</style>
+<header><div class="kicker">AI LAYER 02 · TRADITIONAL MACHINE LEARNING</div><h1>Chicago Permit Delay Triage</h1>
+<p class="muted">Replay a capacity-constrained queue: which eventually issued permits would be flagged for early review of a potential 30-day delay? The 30-day threshold is a portfolio assumption, not an official SLA.</p></header>
+<div class="controls">
+<label>Review capacity per week<select id="capacity"><option>5</option><option>10</option><option selected>20</option><option>35</option><option>50</option></select></label>
+<label>Compare with<select id="compare"><option value="type_rate">Historical permit-type rate</option><option value="fifo">First in, first out</option></select></label>
+<button id="download" type="button">Download weekly aggregates</button></div>
+<div id="status" style="margin-top:14px"></div><div class="grid" id="tiles"></div>
+<section class="panel"><h2 style="margin:0">Delayed permits flagged per week</h2>
+<p class="muted">Held-out starts from January through May 2026, limited to permits issued within 180 days. No live pending queue, no measured effect on issuance speed.</p>
+<svg viewBox="0 0 950 210" id="chart" role="img" aria-label="Weekly delayed permits flagged by the model and selected baseline"></svg>
+<div class="legend"><span style="--c:#60e0c7">Gradient boosting</span><span style="--c:#f6bb63">Selected baseline</span></div></section>
+<footer class="muted"><a href="https://data.cityofchicago.org/Buildings/Building-Permits/ydr8-5enu">Chicago Data Portal · Building Permits</a>. No permit identifiers, addresses or individual scores are in this demo.</footer>
+<script src="replay.js"></script>
+<script>
+"use strict";
+const $=id=>document.getElementById(id), r=window.REPLAY;
+if(!r){$('status').textContent='Replay unavailable. Run python project.py first.';}else{
+ function current(){return [r.results[$('capacity').value],$('compare').value];}
+ function draw(){
+ let [q,k]=current(), m=q.summary.gradient_boosting, b=q.summary[k];
+ $('status').textContent='Validation-selected policy at 20 slots: '+(r.selection_pinned==='gradient_boosting'?'gradient boosting.':'the historical permit-type rate.');
+ $('tiles').innerHTML=[['Test cohort',m.total],['Delayed · model flagged',m.captured],['Delayed · baseline flagged',b.captured],['Model recall',(100*m.recall).toFixed(1)+'%']].map(([a,v])=>'<div class="tile"><span class="muted">'+a+'</span><strong>'+v.toLocaleString()+'</strong></div>').join('');
+ let series=[q.weeks.gradient_boosting,q.weeks[k]], ymax=+$('capacity').value;
+ let xy=(v,i)=>[48+i*880/Math.max(1,series[0].length-1),174-v.captured*155/ymax];
+ let bands=[0,.25,.5,.75,1].map(f=>{let y=174-155*f;return '<line x1="48" y1="'+y+'" x2="930" y2="'+y+'" stroke="#34496a"/><text x="40" y="'+(y+4)+'" fill="#adbad3" text-anchor="end" font-size="11">'+Math.round(f*ymax)+'</text>';}).join('');
+ let paths=series.map((vs,j)=>'<polyline fill="none" stroke="'+['#60e0c7','#f6bb63'][j]+'" stroke-width="2.6" '+(j===1?'stroke-dasharray="6 5" ':'')+'points="'+vs.map(xy).join(' ')+'"/>').join('');
+ $('chart').innerHTML=bands+paths+'<text x="48" y="204" fill="#adbad3" font-size="12">'+series[0][0].date+'</text><text x="930" y="204" fill="#adbad3" text-anchor="end" font-size="12">'+series[0].at(-1).date+'</text>';
+ }
+ for(const k of ['capacity','compare'])$(k).addEventListener('change',draw);
+ $('download').addEventListener('click',()=>{
+ let [q,k]=current(), m=q.weeks.gradient_boosting, b=q.weeks[k];
+ let csv='week_start,eligible_requests,late_requests,reviewed_model,flagged_late_model,reviewed_baseline,flagged_late_baseline\n'+m.map((x,i)=>[x.date,x.total,x.late,x.selected,x.captured,b[i].selected,b[i].captured].join(',')).join('\n');
+ let link=document.createElement('a');link.download='chicago-permit-queue.csv';link.href=URL.createObjectURL(new Blob([csv],{type:'text/csv'}));link.click();setTimeout(()=>URL.revokeObjectURL(link.href),500);
+ });
+ draw();
+}
+</script>
+</html>

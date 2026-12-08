@@ -1,0 +1,356 @@
+{
+  "source": "https://data.cityofchicago.org/Buildings/Building-Permits/ydr8-5enu",
+  "source_partitions": [
+    {
+      "start": "2022-01-01",
+      "stop": "2022-04-01",
+      "url": "https://data.cityofchicago.org/resource/ydr8-5enu.json?%24select=id%2Capplication_start_date%2Cissue_date%2Cpermit_type%2Cprocessing_time&%24where=application_start_date+%3E%3D+%272022-01-01T00%3A00%3A00%27+and+application_start_date+%3C+%272022-04-01T00%3A00%3A00%27&%24limit=20000&%24order=application_start_date%2Cid",
+      "rows": 8888,
+      "sha256": "88b5b2c5c5d84a165cf2e907dc4ee6aaa182919e5b4e027c9df3c4ae589da82f"
+    },
+    {
+      "start": "2022-04-01",
+      "stop": "2022-07-01",
+      "url": "https://data.cityofchicago.org/resource/ydr8-5enu.json?%24select=id%2Capplication_start_date%2Cissue_date%2Cpermit_type%2Cprocessing_time&%24where=application_start_date+%3E%3D+%272022-04-01T00%3A00%3A00%27+and+application_start_date+%3C+%272022-07-01T00%3A00%3A00%27&%24limit=20000&%24order=application_start_date%2Cid",
+      "rows": 10735,
+      "sha256": "d6c3ed195c44d5f9211a57524b2ade9c1dca1dd24ab7799a18b2c9d4d4b28ac3"
+    },
+    {
+      "start": "2022-07-01",
+      "stop": "2022-10-01",
+      "url": "https://data.cityofchicago.org/resource/ydr8-5enu.json?%24select=id%2Capplication_start_date%2Cissue_date%2Cpermit_type%2Cprocessing_time&%24where=application_start_date+%3E%3D+%272022-07-01T00%3A00%3A00%27+and+application_start_date+%3C+%272022-10-01T00%3A00%3A00%27&%24limit=20000&%24order=application_start_date%2Cid",
+      "rows": 10352,
+      "sha256": "505ef3cd21aa2dca90022476060479b49f39974e39b7cfa6c4897a10dbee77b0"
+    },
+    {
+      "start": "2022-10-01",
+      "stop": "2023-01-01",
+      "url": "https://data.cityofchicago.org/resource/ydr8-5enu.json?%24select=id%2Capplication_start_date%2Cissue_date%2Cpermit_type%2Cprocessing_time&%24where=application_start_date+%3E%3D+%272022-10-01T00%3A00%3A00%27+and+application_start_date+%3C+%272023-01-01T00%3A00%3A00%27&%24limit=20000&%24order=application_start_date%2Cid",
+      "rows": 8375,
+      "sha256": "ecf51b9eab087f6e9fb77e0400f5c8368854bbdcaaac60e67a6ece7b8b88ba6f"
+    },
+    {
+      "start": "2023-01-01",
+      "stop": "2023-04-01",
+      "url": "https://data.cityofchicago.org/resource/ydr8-5enu.json?%24select=id%2Capplication_start_date%2Cissue_date%2Cpermit_type%2Cprocessing_time&%24where=application_start_date+%3E%3D+%272023-01-01T00%3A00%3A00%27+and+application_start_date+%3C+%272023-04-01T00%3A00%3A00%27&%24limit=20000&%24order=application_start_date%2Cid",
+      "rows": 8460,
+      "sha256": "a0dc035b1d32b2f05d237892bb9c68f3243da4eb635beb4ee86b73db6c04dc91"
+    },
+    {
+      "start": "2023-04-01",
+      "stop": "2023-07-01",
+      "url": "https://data.cityofchicago.org/resource/ydr8-5enu.json?%24select=id%2Capplication_start_date%2Cissue_date%2Cpermit_type%2Cprocessing_time&%24where=application_start_date+%3E%3D+%272023-04-01T00%3A00%3A00%27+and+application_start_date+%3C+%272023-07-01T00%3A00%3A00%27&%24limit=20000&%24order=application_start_date%2Cid",
+      "rows": 9845,
+      "sha256": "e666a528f8a488f2a277ab1c8ad95ed9c5e1334a45797f383844778ca24a2a4e"
+    },
+    {
+      "start": "2023-07-01",
+      "stop": "2023-10-01",
+      "url": "https://data.cityofchicago.org/resource/ydr8-5enu.json?%24select=id%2Capplication_start_date%2Cissue_date%2Cpermit_type%2Cprocessing_time&%24where=application_start_date+%3E%3D+%272023-07-01T00%3A00%3A00%27+and+application_start_date+%3C+%272023-10-01T00%3A00%3A00%27&%24limit=20000&%24order=application_start_date%2Cid",
+      "rows": 9051,
+      "sha256": "73902777235e097e49accdfe2ea2a4edbc42962c6a551bc6b4aa069e880a2a70"
+    },
+    {
+      "start": "2023-10-01",
+      "stop": "2024-01-01",
+      "url": "https://data.cityofchicago.org/resource/ydr8-5enu.json?%24select=id%2Capplication_start_date%2Cissue_date%2Cpermit_type%2Cprocessing_time&%24where=application_start_date+%3E%3D+%272023-10-01T00%3A00%3A00%27+and+application_start_date+%3C+%272024-01-01T00%3A00%3A00%27&%24limit=20000&%24order=application_start_date%2Cid",
+      "rows": 7428,
+      "sha256": "cab87103c8ad6edfc0d01258ede039d62cab610228e77fa72301b27db2b58d9a"
+    },
+    {
+      "start": "2024-01-01",
+      "stop": "2024-04-01",
+      "url": "https://data.cityofchicago.org/resource/ydr8-5enu.json?%24select=id%2Capplication_start_date%2Cissue_date%2Cpermit_type%2Cprocessing_time&%24where=application_start_date+%3E%3D+%272024-01-01T00%3A00%3A00%27+and+application_start_date+%3C+%272024-04-01T00%3A00%3A00%27&%24limit=20000&%24order=application_start_date%2Cid",
+      "rows": 7806,
+      "sha256": "702652368744794ab3bfe7dd5a8861c2989dad98586d0a5775166a241702eff4"
+    },
+    {
+      "start": "2024-04-01",
+      "stop": "2024-07-01",
+      "url": "https://data.cityofchicago.org/resource/ydr8-5enu.json?%24select=id%2Capplication_start_date%2Cissue_date%2Cpermit_type%2Cprocessing_time&%24where=application_start_date+%3E%3D+%272024-04-01T00%3A00%3A00%27+and+application_start_date+%3C+%272024-07-01T00%3A00%3A00%27&%24limit=20000&%24order=application_start_date%2Cid",
+      "rows": 9127,
+      "sha256": "55ffa7c65fa986cac0594b147d64798a8c65fa4c78b2df94fae2698e75acc2b3"
+    },
+    {
+      "start": "2024-07-01",
+      "stop": "2024-10-01",
+      "url": "https://data.cityofchicago.org/resource/ydr8-5enu.json?%24select=id%2Capplication_start_date%2Cissue_date%2Cpermit_type%2Cprocessing_time&%24where=application_start_date+%3E%3D+%272024-07-01T00%3A00%3A00%27+and+application_start_date+%3C+%272024-10-01T00%3A00%3A00%27&%24limit=20000&%24order=application_start_date%2Cid",
+      "rows": 9024,
+      "sha256": "2340618a197ce60ac08c6bd740576cca01646ffb595efc8a9d9513e2bd6dc9ca"
+    },
+    {
+      "start": "2024-10-01",
+      "stop": "2025-01-01",
+      "url": "https://data.cityofchicago.org/resource/ydr8-5enu.json?%24select=id%2Capplication_start_date%2Cissue_date%2Cpermit_type%2Cprocessing_time&%24where=application_start_date+%3E%3D+%272024-10-01T00%3A00%3A00%27+and+application_start_date+%3C+%272025-01-01T00%3A00%3A00%27&%24limit=20000&%24order=application_start_date%2Cid",
+      "rows": 7109,
+      "sha256": "fd4012414a21c6b92a3d392be1e1781776843ff09e8b9f023f36328b067254a6"
+    },
+    {
+      "start": "2025-01-01",
+      "stop": "2025-04-01",
+      "url": "https://data.cityofchicago.org/resource/ydr8-5enu.json?%24select=id%2Capplication_start_date%2Cissue_date%2Cpermit_type%2Cprocessing_time&%24where=application_start_date+%3E%3D+%272025-01-01T00%3A00%3A00%27+and+application_start_date+%3C+%272025-04-01T00%3A00%3A00%27&%24limit=20000&%24order=application_start_date%2Cid",
+      "rows": 6935,
+      "sha256": "a995da0476125ea3679f6157434de7bf5b596c33a494a670f1e0a223c2502170"
+    },
+    {
+      "start": "2025-04-01",
+      "stop": "2025-07-01",
+      "url": "https://data.cityofchicago.org/resource/ydr8-5enu.json?%24select=id%2Capplication_start_date%2Cissue_date%2Cpermit_type%2Cprocessing_time&%24where=application_start_date+%3E%3D+%272025-04-01T00%3A00%3A00%27+and+application_start_date+%3C+%272025-07-01T00%3A00%3A00%27&%24limit=20000&%24order=application_start_date%2Cid",
+      "rows": 8736,
+      "sha256": "567ab9fc6e747114fad942a1aba42de9dcb0c94d0456972cada0b59b91102ea6"
+    },
+    {
+      "start": "2026-01-01",
+      "stop": "2026-02-01",
+      "url": "https://data.cityofchicago.org/resource/ydr8-5enu.json?%24select=id%2Capplication_start_date%2Cissue_date%2Cpermit_type%2Cprocessing_time&%24where=application_start_date+%3E%3D+%272026-01-01T00%3A00%3A00%27+and+application_start_date+%3C+%272026-02-01T00%3A00%3A00%27&%24limit=20000&%24order=application_start_date%2Cid",
+      "rows": 1933,
+      "sha256": "7caee209e8e8450764b789099b6655c38b870b35d8aa9b2b2085abc77a07f28d"
+    },
+    {
+      "start": "2026-02-01",
+      "stop": "2026-03-01",
+      "url": "https://data.cityofchicago.org/resource/ydr8-5enu.json?%24select=id%2Capplication_start_date%2Cissue_date%2Cpermit_type%2Cprocessing_time&%24where=application_start_date+%3E%3D+%272026-02-01T00%3A00%3A00%27+and+application_start_date+%3C+%272026-03-01T00%3A00%3A00%27&%24limit=20000&%24order=application_start_date%2Cid",
+      "rows": 2118,
+      "sha256": "7eea54cd2a9edd921d6946efc3ec6bf2b2f802c443bcccbea1db3d5ada449c04"
+    },
+    {
+      "start": "2026-03-01",
+      "stop": "2026-04-01",
+      "url": "https://data.cityofchicago.org/resource/ydr8-5enu.json?%24select=id%2Capplication_start_date%2Cissue_date%2Cpermit_type%2Cprocessing_time&%24where=application_start_date+%3E%3D+%272026-03-01T00%3A00%3A00%27+and+application_start_date+%3C+%272026-04-01T00%3A00%3A00%27&%24limit=20000&%24order=application_start_date%2Cid",
+      "rows": 2736,
+      "sha256": "bf7996d1e3ead7aed3e16b50cec8c19e04c684401d13b69b0776f890759ab02d"
+    },
+    {
+      "start": "2026-04-01",
+      "stop": "2026-05-01",
+      "url": "https://data.cityofchicago.org/resource/ydr8-5enu.json?%24select=id%2Capplication_start_date%2Cissue_date%2Cpermit_type%2Cprocessing_time&%24where=application_start_date+%3E%3D+%272026-04-01T00%3A00%3A00%27+and+application_start_date+%3C+%272026-05-01T00%3A00%3A00%27&%24limit=20000&%24order=application_start_date%2Cid",
+      "rows": 2875,
+      "sha256": "2d5ea0c638c866c5c7ec64a9f7de810a30d5b179faf4113277d6f2fb6dcd9f19"
+    },
+    {
+      "start": "2026-05-01",
+      "stop": "2026-06-01",
+      "url": "https://data.cityofchicago.org/resource/ydr8-5enu.json?%24select=id%2Capplication_start_date%2Cissue_date%2Cpermit_type%2Cprocessing_time&%24where=application_start_date+%3E%3D+%272026-05-01T00%3A00%3A00%27+and+application_start_date+%3C+%272026-06-01T00%3A00%3A00%27&%24limit=20000&%24order=application_start_date%2Cid",
+      "rows": 2686,
+      "sha256": "c765e4bee6bc1fc2f4b2b704a498c15871be3bec2d6eea0171c6aba39834d019"
+    }
+  ],
+  "raw_count": 134219,
+  "eligible_count": 130177,
+  "model": "histogram gradient boosting",
+  "target_days": 30,
+  "cohort_issue_by_days": 180,
+  "train_rows": 73174,
+  "val_rows": 27891,
+  "refit_rows": 118062,
+  "test_rows": 12115,
+  "test_late": 2738,
+  "selection_pinned": "gradient_boosting",
+  "val_at_20": {
+    "type_rate": {
+      "total": 27891,
+      "late": 5752,
+      "selected": 980,
+      "captured": 546,
+      "precision": 0.5571428571428572,
+      "recall": 0.09492350486787204
+    },
+    "gradient_boosting": {
+      "total": 27891,
+      "late": 5752,
+      "selected": 980,
+      "captured": 631,
+      "precision": 0.6438775510204081,
+      "recall": 0.1097009735744089
+    }
+  },
+  "test_metrics": {
+    "type_rate": {
+      "average_precision": 0.5465067595439446,
+      "brier": 0.12732413087387978,
+      "roc_auc": 0.7969940943886682
+    },
+    "gradient_boosting": {
+      "average_precision": 0.5974487183432877,
+      "brier": 0.1257952995582905,
+      "roc_auc": 0.8123789982996956
+    }
+  },
+  "results": {
+    "5": {
+      "fifo": {
+        "total": 12115,
+        "late": 2738,
+        "selected": 110,
+        "captured": 54,
+        "precision": 0.4909090909090909,
+        "recall": 0.019722425127830533
+      },
+      "type_rate": {
+        "total": 12115,
+        "late": 2738,
+        "selected": 110,
+        "captured": 57,
+        "precision": 0.5181818181818182,
+        "recall": 0.020818115412710007
+      },
+      "gradient_boosting": {
+        "total": 12115,
+        "late": 2738,
+        "selected": 110,
+        "captured": 79,
+        "precision": 0.7181818181818181,
+        "recall": 0.02885317750182615
+      },
+      "paired_capture_gain_interval": {
+        "mean_delta_per_week": 1.0,
+        "block_length_weeks": 3,
+        "repetitions": 2500,
+        "interval_95": [
+          0.36363636363636365,
+          1.5909090909090908
+        ]
+      }
+    },
+    "10": {
+      "fifo": {
+        "total": 12115,
+        "late": 2738,
+        "selected": 220,
+        "captured": 123,
+        "precision": 0.5590909090909091,
+        "recall": 0.04492330168005844
+      },
+      "type_rate": {
+        "total": 12115,
+        "late": 2738,
+        "selected": 220,
+        "captured": 134,
+        "precision": 0.6090909090909091,
+        "recall": 0.04894083272461651
+      },
+      "gradient_boosting": {
+        "total": 12115,
+        "late": 2738,
+        "selected": 220,
+        "captured": 156,
+        "precision": 0.7090909090909091,
+        "recall": 0.05697589481373265
+      },
+      "paired_capture_gain_interval": {
+        "mean_delta_per_week": 1.0,
+        "block_length_weeks": 3,
+        "repetitions": 2500,
+        "interval_95": [
+          0.22727272727272727,
+          1.9090909090909092
+        ]
+      }
+    },
+    "20": {
+      "fifo": {
+        "total": 12115,
+        "late": 2738,
+        "selected": 440,
+        "captured": 256,
+        "precision": 0.5818181818181818,
+        "recall": 0.09349890430971512
+      },
+      "type_rate": {
+        "total": 12115,
+        "late": 2738,
+        "selected": 440,
+        "captured": 290,
+        "precision": 0.6590909090909091,
+        "recall": 0.10591672753834916
+      },
+      "gradient_boosting": {
+        "total": 12115,
+        "late": 2738,
+        "selected": 440,
+        "captured": 302,
+        "precision": 0.6863636363636364,
+        "recall": 0.11029948867786706
+      },
+      "paired_capture_gain_interval": {
+        "mean_delta_per_week": 0.5454545454545454,
+        "block_length_weeks": 3,
+        "repetitions": 2500,
+        "interval_95": [
+          -0.7727272727272727,
+          2.0238636363636404
+        ]
+      }
+    },
+    "35": {
+      "fifo": {
+        "total": 12115,
+        "late": 2738,
+        "selected": 770,
+        "captured": 426,
+        "precision": 0.5532467532467532,
+        "recall": 0.1555880204528853
+      },
+      "type_rate": {
+        "total": 12115,
+        "late": 2738,
+        "selected": 770,
+        "captured": 486,
+        "precision": 0.6311688311688312,
+        "recall": 0.1775018261504748
+      },
+      "gradient_boosting": {
+        "total": 12115,
+        "late": 2738,
+        "selected": 770,
+        "captured": 513,
+        "precision": 0.6662337662337663,
+        "recall": 0.18736303871439006
+      },
+      "paired_capture_gain_interval": {
+        "mean_delta_per_week": 1.2272727272727273,
+        "block_length_weeks": 3,
+        "repetitions": 2500,
+        "interval_95": [
+          -0.6363636363636364,
+          3.0
+        ]
+      }
+    },
+    "50": {
+      "fifo": {
+        "total": 12115,
+        "late": 2738,
+        "selected": 1100,
+        "captured": 504,
+        "precision": 0.4581818181818182,
+        "recall": 0.18407596785975164
+      },
+      "type_rate": {
+        "total": 12115,
+        "late": 2738,
+        "selected": 1100,
+        "captured": 683,
+        "precision": 0.6209090909090909,
+        "recall": 0.24945215485756025
+      },
+      "gradient_boosting": {
+        "total": 12115,
+        "late": 2738,
+        "selected": 1100,
+        "captured": 711,
+        "precision": 0.6463636363636364,
+        "recall": 0.25967859751643535
+      },
+      "paired_capture_gain_interval": {
+        "mean_delta_per_week": 1.2727272727272727,
+        "block_length_weeks": 3,
+        "repetitions": 2500,
+        "interval_95": [
+          -0.8181818181818182,
+          3.3181818181818183
+        ]
+      }
+    }
+  }
+}
